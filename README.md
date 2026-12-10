@@ -88,7 +88,7 @@ plt.show()
 
 <img width="652" height="527" alt="Screenshot 2026-11-23 151501" src="https://github.com/user-attachments/assets/8e6633e5-278e-4bf7-b3eb-2c80413e0967" />        
 
-# RESULT :
+# Result :
 This project analyzes the Titanic dataset using Python, Pandas, NumPy, Seaborn, and Matplotlib.
 It performs data cleaning, handles missing values, identifies outliers, and visualizes survival patterns.
 
